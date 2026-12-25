@@ -1,0 +1,13 @@
+node_modules/
+public/cloud.js
+.firebaserc
+.firebase/
+firestore.rules
+firebase.local.json
+firebase-debug*.log
+*.log
+.env*
+
+# personal planner data
+living-planner-*.json
+my-courses.json

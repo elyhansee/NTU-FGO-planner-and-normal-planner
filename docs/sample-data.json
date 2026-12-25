@@ -1,0 +1,736 @@
+{
+ "app": "living-planner",
+ "v": 1,
+ "docs": {
+  "settings": {
+   "k": "settings",
+   "name": "Alex",
+   "cur": "$",
+   "glasses": 8,
+   "scene": "meadow"
+  },
+  "h0": {
+   "k": "habit",
+   "t": "Drink water",
+   "i": "water",
+   "c": 5,
+   "days": [],
+   "n": 0,
+   "from": "2026-12-01"
+  },
+  "h1": {
+   "k": "habit",
+   "t": "Stretch",
+   "i": "move",
+   "c": 1,
+   "days": [],
+   "n": 1,
+   "from": "2026-12-01"
+  },
+  "h2": {
+   "k": "habit",
+   "t": "Read 10 pages",
+   "i": "book",
+   "c": 6,
+   "days": [],
+   "n": 2,
+   "from": "2026-12-01"
+  },
+  "h3": {
+   "k": "habit",
+   "t": "Vitamins",
+   "i": "pill",
+   "c": 3,
+   "days": [],
+   "n": 3,
+   "from": "2026-12-01"
+  },
+  "h4": {
+   "k": "habit",
+   "t": "Morning light",
+   "i": "sun",
+   "c": 2,
+   "days": [],
+   "n": 4,
+   "from": "2026-12-01"
+  },
+  "h5": {
+   "k": "habit",
+   "t": "Journal",
+   "i": "pen",
+   "c": 7,
+   "days": [],
+   "n": 5,
+   "from": "2026-12-01"
+  },
+  "m_2026-12": {
+   "k": "month",
+   "d": {
+    "1": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h2": 1,
+      "h3": 1,
+      "h4": 1,
+      "h5": 1
+     },
+     "mood": 3,
+     "w": 3,
+     "sl": 7,
+     "en": 8
+    },
+    "2": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h2": 1,
+      "h3": 1,
+      "h4": 1
+     },
+     "mood": 3,
+     "w": 5,
+     "sl": 7,
+     "en": 5
+    },
+    "3": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h2": 1,
+      "h5": 1
+     },
+     "mood": 3,
+     "w": 8,
+     "sl": 8,
+     "en": 8
+    },
+    "4": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h2": 1
+     },
+     "mood": 3,
+     "w": 3,
+     "sl": 7.5,
+     "en": 8
+    },
+    "5": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h2": 1,
+      "h3": 1,
+      "h4": 1,
+      "h5": 1
+     },
+     "mood": 4,
+     "w": 4,
+     "sl": 7,
+     "en": 6
+    },
+    "6": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h2": 1,
+      "h3": 1,
+      "h5": 1
+     },
+     "mood": 4,
+     "w": 8,
+     "sl": 7.5,
+     "en": 5
+    },
+    "7": {
+     "done": {
+      "h1": 1,
+      "h2": 1,
+      "h3": 1,
+      "h4": 1,
+      "h5": 1
+     },
+     "mood": 3,
+     "w": 6,
+     "sl": 7.5,
+     "en": 9
+    },
+    "8": {
+     "done": {
+      "h0": 1,
+      "h2": 1,
+      "h3": 1,
+      "h4": 1,
+      "h5": 1
+     },
+     "mood": 3,
+     "w": 3,
+     "sl": 7.5,
+     "en": 5
+    },
+    "9": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h2": 1,
+      "h3": 1,
+      "h5": 1
+     },
+     "mood": 3,
+     "w": 3,
+     "sl": 7.5,
+     "en": 6
+    },
+    "10": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h2": 1,
+      "h5": 1
+     },
+     "mood": 2,
+     "w": 5,
+     "sl": 7,
+     "en": 7
+    },
+    "11": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h2": 1,
+      "h3": 1,
+      "h4": 1,
+      "h5": 1
+     },
+     "mood": 4,
+     "w": 4,
+     "sl": 7.5,
+     "en": 6
+    },
+    "12": {
+     "done": {
+      "h1": 1,
+      "h2": 1,
+      "h3": 1,
+      "h5": 1
+     },
+     "mood": 2,
+     "w": 3,
+     "sl": 7,
+     "en": 8
+    },
+    "13": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h2": 1,
+      "h3": 1,
+      "h4": 1
+     },
+     "mood": 2,
+     "w": 7,
+     "sl": 7.5,
+     "en": 7
+    },
+    "14": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h2": 1,
+      "h3": 1,
+      "h4": 1,
+      "h5": 1
+     },
+     "mood": 4,
+     "w": 4,
+     "sl": 8,
+     "en": 5
+    },
+    "15": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h2": 1,
+      "h3": 1,
+      "h4": 1,
+      "h5": 1
+     },
+     "mood": 3,
+     "w": 4,
+     "sl": 7.5,
+     "en": 4
+    },
+    "16": {
+     "done": {
+      "h1": 1,
+      "h2": 1,
+      "h3": 1,
+      "h5": 1
+     },
+     "mood": 2,
+     "w": 6,
+     "sl": 8,
+     "en": 4
+    },
+    "17": {
+     "done": {
+      "h0": 1,
+      "h2": 1,
+      "h4": 1,
+      "h5": 1
+     },
+     "mood": 4,
+     "w": 8,
+     "sl": 7.5,
+     "en": 7
+    },
+    "18": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h2": 1,
+      "h3": 1
+     },
+     "mood": 2,
+     "w": 5,
+     "sl": 7,
+     "en": 4
+    },
+    "19": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h2": 1,
+      "h3": 1
+     },
+     "mood": 4,
+     "w": 7,
+     "sl": 8,
+     "en": 9
+    },
+    "20": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h2": 1,
+      "h3": 1,
+      "h4": 1,
+      "h5": 1
+     },
+     "mood": 3,
+     "w": 3,
+     "sl": 8,
+     "en": 7
+    },
+    "21": {
+     "done": {
+      "h1": 1,
+      "h3": 1,
+      "h4": 1,
+      "h5": 1
+     },
+     "mood": 4,
+     "w": 7,
+     "sl": 8,
+     "en": 4
+    },
+    "22": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h2": 1,
+      "h3": 1,
+      "h4": 1,
+      "h5": 1
+     },
+     "mood": 2,
+     "w": 5,
+     "sl": 6.5,
+     "en": 8
+    },
+    "23": {
+     "done": {
+      "h1": 1,
+      "h2": 1,
+      "h3": 1,
+      "h5": 1
+     },
+     "mood": 3,
+     "w": 5,
+     "sl": 8,
+     "en": 5
+    },
+    "24": {
+     "done": {
+      "h0": 1,
+      "h2": 1,
+      "h3": 1,
+      "h5": 1
+     },
+     "mood": 3,
+     "w": 7,
+     "sl": 8,
+     "en": 7
+    },
+    "25": {
+     "done": {
+      "h1": 1,
+      "h2": 1,
+      "h4": 1,
+      "h5": 1
+     },
+     "mood": 4,
+     "w": 6,
+     "sl": 6.5,
+     "en": 8
+    },
+    "26": {
+     "done": {
+      "h0": 1,
+      "h2": 1,
+      "h3": 1,
+      "h4": 1,
+      "h5": 1
+     },
+     "mood": 2,
+     "w": 8,
+     "sl": 7,
+     "en": 4
+    },
+    "27": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h2": 1,
+      "h3": 1,
+      "h4": 1,
+      "h5": 1
+     },
+     "mood": 3,
+     "w": 6,
+     "sl": 7.5,
+     "en": 6
+    },
+    "28": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h3": 1,
+      "h4": 1
+     },
+     "mood": 4,
+     "w": 7,
+     "sl": 7.5,
+     "en": 8
+    },
+    "29": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h2": 1,
+      "h3": 1,
+      "h4": 1,
+      "h5": 1
+     },
+     "mood": 3,
+     "w": 4,
+     "sl": 8,
+     "en": 4
+    },
+    "30": {
+     "done": {
+      "h0": 1,
+      "h1": 1,
+      "h2": 1,
+      "h3": 1,
+      "h5": 1
+     },
+     "mood": 3,
+     "w": 8,
+     "sl": 6.5,
+     "en": 4
+    },
+    "31": {
+     "done": {
+      "h0": 1,
+      "h2": 1,
+      "h3": 1,
+      "h4": 1,
+      "h5": 1
+     },
+     "mood": 2,
+     "w": 7,
+     "sl": 6.5,
+     "en": 8
+    }
+   }
+  },
+  "t0": {
+   "k": "task",
+   "t": "Buy wrapping paper",
+   "date": "2026-12-25",
+   "n": 0
+  },
+  "t1": {
+   "k": "task",
+   "t": "Reply to Sam",
+   "date": "2026-12-25",
+   "n": 1
+  },
+  "t2": {
+   "k": "task",
+   "t": "Book dentist",
+   "date": "2026-12-28",
+   "n": 2
+  },
+  "e0": {
+   "k": "event",
+   "t": "Climbing",
+   "date": "2026-12-23",
+   "at": "18:30",
+   "to": "20:00",
+   "c": 4,
+   "rep": "weekly"
+  },
+  "e1": {
+   "k": "event",
+   "t": "Dinner with friends",
+   "date": "2026-12-25",
+   "at": "19:00",
+   "to": "21:00",
+   "c": 1,
+   "rep": ""
+  },
+  "e2": {
+   "k": "event",
+   "t": "Study group",
+   "date": "2026-12-29",
+   "at": "14:00",
+   "to": "16:00",
+   "c": 6,
+   "rep": ""
+  },
+  "d1": {
+   "k": "dream",
+   "t": "Run a 10K",
+   "why": "Because I said I never could",
+   "by": "2027-06-30",
+   "c": 1,
+   "steps": [
+    {
+     "t": "Run for 10 minutes",
+     "d": true
+    },
+    {
+     "t": "Finish a 5K",
+     "d": true
+    },
+    {
+     "t": "Sign up for a race",
+     "d": false
+    }
+   ]
+  },
+  "b0": {
+   "k": "book",
+   "t": "The Quiet Orchard",
+   "st": "Finished",
+   "pg": 300,
+   "pp": 300,
+   "c": 0,
+   "n": 0
+  },
+  "b1": {
+   "k": "book",
+   "t": "Maps for Beginners",
+   "st": "Reading",
+   "pg": 140,
+   "pp": 300,
+   "c": 2,
+   "n": 1
+  },
+  "b2": {
+   "k": "book",
+   "t": "Small Machines",
+   "st": "Finished",
+   "pg": 220,
+   "pp": 300,
+   "c": 4,
+   "n": 2
+  },
+  "b3": {
+   "k": "book",
+   "t": "Letters to a Lighthouse",
+   "st": "Want to read",
+   "pg": 0,
+   "pp": 300,
+   "c": 6,
+   "n": 3
+  },
+  "x0": {
+   "k": "money",
+   "ty": "Income",
+   "amt": 900,
+   "t": "Part-time job",
+   "cat": "Other",
+   "date": "2026-12-05",
+   "n": 0
+  },
+  "x1": {
+   "k": "money",
+   "ty": "Expense",
+   "amt": 86.4,
+   "t": "Groceries",
+   "cat": "Food",
+   "date": "2026-12-10",
+   "n": 1
+  },
+  "x2": {
+   "k": "money",
+   "ty": "Expense",
+   "amt": 32,
+   "t": "Bus pass",
+   "cat": "Transport",
+   "date": "2026-12-15",
+   "n": 2
+  },
+  "x3": {
+   "k": "money",
+   "ty": "Expense",
+   "amt": 45,
+   "t": "Gifts",
+   "cat": "Shopping",
+   "date": "2026-12-20",
+   "n": 3
+  },
+  "j_2026-12-24": {
+   "k": "journal",
+   "date": "2026-12-24",
+   "x": "Finished the last assignment. The pond looked happy.",
+   "g": [
+    "Hot soup",
+    "A long walk",
+    ""
+   ]
+  },
+  "grades": {
+   "k": "grades",
+   "target": 4.2,
+   "min": 3.5,
+   "cap": 12
+  },
+  "c0": {
+   "k": "course",
+   "n": 0,
+   "term": "Y1S1",
+   "code": "CS101",
+   "t": "Programming Basics",
+   "ty": "Core",
+   "au": 4,
+   "g": "A-",
+   "st": "Completed",
+   "no": "Yes"
+  },
+  "c1": {
+   "k": "course",
+   "n": 1,
+   "term": "Y1S1",
+   "code": "MA101",
+   "t": "Calculus",
+   "ty": "Core",
+   "au": 4,
+   "g": "B-",
+   "st": "Completed",
+   "no": "Yes",
+   "fgo": true
+  },
+  "c2": {
+   "k": "course",
+   "n": 2,
+   "term": "Y1S1",
+   "code": "WR100",
+   "t": "Academic Writing",
+   "ty": "ICC",
+   "au": 3,
+   "g": "A",
+   "st": "Completed",
+   "no": "Yes"
+  },
+  "c3": {
+   "k": "course",
+   "n": 3,
+   "term": "Y1S2",
+   "code": "CS102",
+   "t": "Data Structures",
+   "ty": "Core",
+   "au": 4,
+   "g": "B+",
+   "st": "Completed",
+   "no": "Yes"
+  },
+  "c4": {
+   "k": "course",
+   "n": 4,
+   "term": "Y1S2",
+   "code": "ST100",
+   "t": "Statistics",
+   "ty": "Core",
+   "au": 3,
+   "g": "B-",
+   "st": "Completed",
+   "no": "Yes"
+  },
+  "c5": {
+   "k": "course",
+   "n": 5,
+   "term": "Y1S2",
+   "code": "PH110",
+   "t": "Photography",
+   "ty": "BDE",
+   "au": 3,
+   "g": "A",
+   "st": "Completed",
+   "no": "Yes"
+  },
+  "c20": {
+   "k": "course",
+   "n": 20,
+   "term": "Y2S1",
+   "code": "CS201",
+   "t": "Operating Systems",
+   "ty": "Core",
+   "au": 4,
+   "g": "B+",
+   "st": "To come",
+   "no": "Yes",
+   "why": "CAN GET B+"
+  },
+  "c21": {
+   "k": "course",
+   "n": 21,
+   "term": "Y2S1",
+   "code": "CS210",
+   "t": "Interface Design",
+   "ty": "MPE",
+   "au": 3,
+   "g": "A",
+   "st": "To come",
+   "no": "Yes",
+   "why": "MUST GET A"
+  },
+  "c22": {
+   "k": "course",
+   "n": 22,
+   "term": "Y2S2",
+   "code": "CS299",
+   "t": "Internship",
+   "ty": "Core",
+   "au": 10,
+   "g": "A",
+   "st": "To come",
+   "no": "No",
+   "why": "MUST GET A"
+  }
+ }
+}

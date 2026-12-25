@@ -1,0 +1,19 @@
+{
+  "name": "living-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A habit planner where keeping your habits brings a pixel art world to life.",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/cloud.js --bundle --minify --format=iife --target=es2020 --legal-comments=eof --outfile=public/cloud.js",
+    "start": "npx -y serve public",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "firebase": "^12.0.0"
+  },
+  "overrides": {
+    "@grpc/grpc-js": "^1.14.7"
+  }
+}
