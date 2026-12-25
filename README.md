@@ -6,7 +6,6 @@
 
 Each habit is a flower, lotus, star or cottage window. Finish it and it blooms, opens or lights up. Five animals (Snowy, Miso, Pip, Clover and Truffle) live in the scene. They chase, nap, play ball and share snacks with each other, and cheer when you finish something.
 
-Snowy is based on my late dog.
 
 ## What it does
 
